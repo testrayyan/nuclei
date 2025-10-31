@@ -1,0 +1,21 @@
+# General temporary files
+*.log
+*.tmp
+*.temp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache (if tooling scripts are added)
+__pycache__/
+*.pyc
+
+# Scan output directories
+reports/
